@@ -2,379 +2,1115 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Proyecto demostrativo de una web para un estudio contable."
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <title>Rivas & Asociados | Estudio contable — Demo</title>
-  <meta
-  name="description"
-  content="Proyecto demostrativo de un estudio contable: asesoramiento impositivo, contable y laboral para profesionales, comercios y pymes."
->
+  <meta name="description"
+        content="Rivas & Asociados. Asesoramiento contable, impositivo y laboral para profesionales, comercios y pymes. Proyecto demostrativo.">
 
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, nofollow">
 
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
+  <meta name="theme-color" content="#173a3d">
+
+  <title>Rivas & Asociados | Estudio contable</title>
+
+  <link rel="icon"
+        href="assets/favicon.svg"
+        type="image/svg+xml">
+
+  <link rel="stylesheet" href="css/styles.css?v=4">
+
+  <script src="js/main.js?v=4" defer></script>
 </head>
+
 <body>
 
-  <header class="encabezado">
-  <nav class="navegacion contenedor" aria-label="Navegación principal">
-    <a class="marca" href="#inicio" aria-label="Rivas y Asociados, inicio">
-      <span class="marca-icono" aria-hidden="true">R.</span>
+  <a class="saltar-contenido" href="#contenido">
+    Saltar al contenido
+  </a>
 
-      <span class="marca-texto">
-        Rivas & Asociados
-        <small>ESTUDIO CONTABLE</small>
-      </span>
-    </a>
+  <!-- NAVEGACIÓN -->
 
-    <button
-      class="menu-toggle"
-      type="button"
-      aria-expanded="false"
-      aria-controls="menu-principal"
-      hidden
+  <header class="encabezado" id="encabezado">
+
+    <nav class="navegacion contenedor"
+         aria-label="Navegación principal">
+
+      <a class="marca" href="#inicio"
+         aria-label="Rivas y Asociados, inicio">
+
+        <span class="marca-icono" aria-hidden="true">
+          R<span>.</span>
+        </span>
+
+        <span class="marca-texto">
+          Rivas &amp; Asociados
+          <small>Estudio contable</small>
+        </span>
+
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+        hidden
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu" id="menu-principal">
+
+        <li>
+          <a href="#inicio">Inicio</a>
+        </li>
+
+        <li>
+          <a href="#servicios">Servicios</a>
+        </li>
+
+        <li>
+          <a href="#estudio">El estudio</a>
+        </li>
+
+        <li>
+          <a href="#preguntas">Preguntas frecuentes</a>
+        </li>
+
+        <li>
+          <a class="menu-contacto" href="#contacto">
+            Solicitar una consulta
+          </a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <main id="contenido">
+
+    <!-- HERO -->
+
+    <section
+      class="bienvenida"
+      id="inicio"
+      aria-labelledby="titulo-inicio"
     >
-      Menú
-    </button>
 
-    <ul class="menu" id="menu-principal">
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#estudio">El estudio</a></li>
-      <li><a class="menu-contacto" href="#contacto">Conversemos</a></li>
-    </ul>
-  </nav>
-</header>
+      <div class="bienvenida-fondo" aria-hidden="true"></div>
 
-  <main>
-  <section
-  id="inicio"
-  class="bienvenida"
-  aria-labelledby="titulo-inicio"
+      <div class="contenedor bienvenida-contenido">
+
+        <div class="bienvenida-texto">
+
+          <div class="identificacion entrada">
+            <span class="identificacion-linea"></span>
+            Asesoramiento contable integral
+          </div>
+
+          <h1 id="titulo-inicio">
+
+            <span class="linea-titulo">
+              <span>Tu actividad.</span>
+            </span>
+
+            <span class="linea-titulo">
+              <span>Tus números.</span>
+            </span>
+
+            <span class="linea-titulo titulo-acento">
+              <span>En buenas manos.</span>
+            </span>
+
+          </h1>
+
+          <p class="bienvenida-descripcion entrada">
+            Asesoramiento contable, impositivo y laboral
+            para profesionales, comercios y empresas.
+            Un estudio que conoce tu actividad y te acompaña
+            en cada etapa.
+          </p>
+
+          <div class="bienvenida-acciones entrada">
+
+            <a class="boton boton-claro" href="#contacto">
+              Coordinar una consulta
+            </a>
+
+            <a class="enlace enlace-claro" href="#servicios">
+              Conocer los servicios
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- COMPOSICIÓN INSPIRADA EN DOCUMENTACIÓN CONTABLE -->
+
+        <div class="bienvenida-visual">
+
+          <div class="documento-respaldo"
+               aria-hidden="true"></div>
+
+          <div class="documento">
+
+            <div class="documento-cabecera">
+
+              <div>
+                <span class="documento-marca">
+                  Rivas &amp; Asociados
+                </span>
+
+                <span class="documento-subtitulo">
+                  Estudio contable
+                </span>
+              </div>
+
+              <span class="documento-monograma"
+                    aria-hidden="true">
+                R.
+              </span>
+
+            </div>
+
+            <div class="documento-titulo">
+              <span>Áreas de trabajo</span>
+
+              <p>
+                Una mirada integral<br>
+                sobre tu actividad.
+              </p>
+            </div>
+
+            <div class="documento-registros">
+
+              <div class="registro">
+                <span class="registro-indice">01</span>
+
+                <div>
+                  <strong>Impuestos</strong>
+                  <small>
+                    Liquidaciones y vencimientos
+                  </small>
+                </div>
+              </div>
+
+              <div class="registro">
+                <span class="registro-indice">02</span>
+
+                <div>
+                  <strong>Contabilidad</strong>
+                  <small>
+                    Registraciones y balances
+                  </small>
+                </div>
+              </div>
+
+              <div class="registro">
+                <span class="registro-indice">03</span>
+
+                <div>
+                  <strong>Laboral</strong>
+                  <small>
+                    Sueldos y cargas sociales
+                  </small>
+                </div>
+              </div>
+
+              <div class="registro">
+                <span class="registro-indice">04</span>
+
+                <div>
+                  <strong>Gestión</strong>
+                  <small>
+                    Organización y planificación
+                  </small>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="documento-pie">
+              <span>R&amp;A</span>
+              <span>Asesoramiento profesional</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="contenedor bienvenida-pie">
+
+        <div class="bienvenida-publico">
+
+          <span>Profesionales independientes</span>
+          <span>Comercios</span>
+          <span>Pequeñas y medianas empresas</span>
+
+        </div>
+
+        <small class="identificacion-demo">
+          Proyecto conceptual
+        </small>
+
+      </div>
+
+    </section>
+
+    <!-- PRESENTACIÓN INSTITUCIONAL -->
+
+<section
+  class="presentacion seccion"
+  aria-labelledby="titulo-presentacion"
 >
-  <div class="bienvenida-texto">
-    <p class="etiqueta">ESTUDIO CONTABLE</p>
 
-    <h1 id="titulo-inicio">
-      Tu negocio crece.<br>
-      <em>Tu tranquilidad también.</em>
-    </h1>
+  <div class="contenedor presentacion-grilla">
 
-    <p class="descripcion">
-      Asesoramiento contable, impositivo y laboral para
-      profesionales, comercios y pymes.
-    </p>
+    <div class="presentacion-contenido revelar">
 
-    <a class="boton" href="#contacto">
-      Consultar al estudio <span aria-hidden="true"></span>
-    </a>
+      <p class="sobrelinea">
+        Nuestro enfoque
+      </p>
 
-    <small class="nota-demo">
-      Proyecto demostrativo · Estudio ficticio
-    </small>
+      <h2 id="titulo-presentacion">
+        Información contable que puedas
+        entender y utilizar.
+      </h2>
+
+      <p>
+        La contabilidad no debería ser una preocupación
+        permanente. Nuestro enfoque combina el cumplimiento
+        de tus obligaciones con el acompañamiento profesional
+        que necesitás para gestionar tu actividad.
+      </p>
+
+      <a class="enlace" href="#estudio">
+        Conocé nuestra forma de trabajar
+      </a>
+
+    </div>
+
+    <div class="presentacion-principios revelar">
+
+      <article class="principio">
+
+        <div class="principio-marca" aria-hidden="true"></div>
+
+        <div>
+
+          <h3>Tus obligaciones, claras.</h3>
+
+          <p>
+            Entender qué corresponde presentar, qué estás
+            pagando y cuáles son tus próximos vencimientos.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="principio">
+
+        <div class="principio-marca" aria-hidden="true"></div>
+
+        <div>
+
+          <h3>Una organización previsible.</h3>
+
+          <p>
+            Ordenar la documentación y planificar
+            las tareas contables de tu actividad.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="principio">
+
+        <div class="principio-marca" aria-hidden="true"></div>
+
+        <div>
+
+          <h3>Información para decidir.</h3>
+
+          <p>
+            Comprender la situación de tu negocio
+            y contar con orientación profesional
+            cuando necesitás avanzar.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
   </div>
 
-  <div class="bienvenida-visual" aria-hidden="true">
-    <div class="visual-cabecera">
-      <span>RIVAS & ASOCIADOS</span>
-      <span>EST. CONTABLE</span>
-    </div>
-
-    <div class="visual-monograma">
-      R<span>.</span>
-    </div>
-
-    <div class="visual-pie">
-      <span>
-        Claridad para decidir.<br>
-        Confianza para avanzar.
-      </span>
-    </div>
-  </div>
 </section>
 
-  <section
-    id="servicios"
-    class="servicios"
-    aria-labelledby="titulo-servicios"
-  >
-    <div class="contenedor">
-      <div class="seccion-intro">
-        <p class="etiqueta">NUESTROS SERVICIOS</p>
+   <!-- SERVICIOS -->
+
+<section
+  class="servicios seccion"
+  id="servicios"
+  aria-labelledby="titulo-servicios"
+>
+
+  <div class="contenedor">
+
+    <div class="cabecera-seccion revelar">
+
+      <div>
+
+        <p class="sobrelinea">
+          Nuestros servicios
+        </p>
 
         <h2 id="titulo-servicios">
-          Tus números en orden.<br>
-          Tu atención en lo que viene.
+          ¿En qué podemos ayudarte?
         </h2>
 
-        <p class="seccion-descripcion">
-          Te acompañamos en las obligaciones de hoy y en las
-          decisiones que hacen crecer tu actividad.
-        </p>
       </div>
 
-      <div class="servicios-grilla">
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">01</span>
-          <h3>Monotributo y autónomos</h3>
-          <p>
-            Altas, recategorizaciones y seguimiento de tus
-            obligaciones. Te ayudamos a entender qué corresponde
-            hacer en cada etapa.
-          </p>
-        </article>
+      <p class="texto-secundario">
+        Asesoramiento adaptado a cada actividad.
+        Seleccioná un servicio para iniciar una consulta
+        sobre tus necesidades.
+      </p>
 
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">02</span>
-          <h3>Liquidación de impuestos</h3>
-          <p>
-            Preparación de declaraciones juradas y organización
-            de vencimientos para mantener al día las obligaciones
-            de tu actividad.
-          </p>
-        </article>
+    </div>
 
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">03</span>
-          <h3>Contabilidad y balances</h3>
-          <p>
-            Registraciones contables y preparación de estados
-            contables para que tengas una visión clara de
-            la situación de tu negocio.
-          </p>
-        </article>
+    <div class="directorio">
 
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">04</span>
-          <h3>Sueldos y cargas sociales</h3>
-          <p>
-            Liquidación de haberes y acompañamiento en las
-            tareas administrativas vinculadas a tu equipo
-            de trabajo.
-          </p>
-        </article>
+      <div class="directorio-cabecera" aria-hidden="true">
 
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">05</span>
-          <h3>Inicio de actividades</h3>
-          <p>
-            Orientación en las inscripciones y en la organización
-            inicial de tu emprendimiento, según las
-            características de tu proyecto.
-          </p>
-        </article>
+        <span>Área de servicio</span>
 
-        <article class="servicio">
-          <span class="servicio-numero" aria-hidden="true">06</span>
-          <h3>Asesoramiento para pymes</h3>
-          <p>
-            Análisis de costos, planificación y seguimiento
-            para tomar decisiones con información
-            contable comprensible.
-          </p>
-        </article>
+        <span>Alcance del acompañamiento</span>
+
       </div>
 
-      <div class="servicios-pie">
-        <p>¿No sabés por dónde empezar? Contanos sobre tu actividad.</p>
-        <a class="enlace-texto" href="#contacto">
-          Hablemos de tu negocio <span aria-hidden="true">&#8600;&#65038;</span>
-        </a>
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="monotributo"
+          >
+            Monotributo y autónomos
+          </a>
+        </h3>
+
+        <p>
+          Inscripciones, recategorizaciones,
+          seguimiento de obligaciones y orientación
+          para profesionales independientes.
+        </p>
+
+      </article>
+
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="impuestos"
+          >
+            Liquidación de impuestos
+          </a>
+        </h3>
+
+        <p>
+          Preparación de declaraciones juradas,
+          planificación de vencimientos y seguimiento
+          de obligaciones impositivas.
+        </p>
+
+      </article>
+
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="contabilidad"
+          >
+            Contabilidad y balances
+          </a>
+        </h3>
+
+        <p>
+          Registraciones, organización de información
+          contable y preparación de estados contables.
+        </p>
+
+      </article>
+
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="sueldos"
+          >
+            Sueldos y cargas sociales
+          </a>
+        </h3>
+
+        <p>
+          Liquidación de haberes y acompañamiento
+          en las obligaciones laborales relacionadas
+          con tu equipo de trabajo.
+        </p>
+
+      </article>
+
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="inicio"
+          >
+            Inicio de actividades
+          </a>
+        </h3>
+
+        <p>
+          Orientación para iniciar un emprendimiento,
+          organizar las inscripciones y comprender
+          las obligaciones correspondientes.
+        </p>
+
+      </article>
+
+      <article class="servicio revelar">
+
+        <h3>
+          <a
+            href="#contacto"
+            class="servicio-nombre"
+            data-servicio="pymes"
+          >
+            Asesoramiento para pymes
+          </a>
+        </h3>
+
+        <p>
+          Análisis de costos, planificación y
+          acompañamiento contable para la gestión
+          cotidiana de tu empresa.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="servicios-pie revelar">
+
+      <div>
+
+        <h3>¿No sabés qué servicio necesitás?</h3>
+
+        <p>
+          Podemos empezar por conocer tu actividad
+          y evaluar qué acompañamiento sería adecuado.
+        </p>
+
       </div>
-    </div>
-  </section>
-
-<section
-  id="estudio"
-  class="estudio"
-  aria-labelledby="titulo-estudio"
->
-  <div class="contenedor estudio-grilla">
-    <div class="estudio-presentacion">
-      <p class="etiqueta">EL ESTUDIO</p>
-
-      <h2 id="titulo-estudio">
-        La contabilidad también<br>
-        se trata de confianza.
-      </h2>
-
-      <p class="seccion-descripcion">
-        En Rivas & Asociados proponemos una forma de trabajar
-        cercana: entender tu actividad, ordenar tus obligaciones
-        y acompañarte en cada decisión.
-      </p>
-
-      <p class="seccion-descripcion">
-        Queremos que sepas qué estás pagando, qué tenés que
-        presentar y cuáles son tus próximos pasos. Con
-        explicaciones claras y un contacto directo.
-      </p>
-
-      <a class="enlace-texto estudio-enlace" href="#contacto">
-        Contanos sobre tu proyecto <span aria-hidden="true">&#8600;&#65038;</span>
-      </a>
-    </div>
-
-    <div class="estudio-panel">
-      <h3>Un proceso claro, desde el primer contacto.</h3>
-
-      <ol class="pasos">
-        <li class="paso">
-          <span class="paso-numero" aria-hidden="true">01</span>
-          <div>
-            <h4>Nos contás sobre tu actividad</h4>
-            <p>
-              Conversamos sobre tu situación actual,
-              tus dudas y lo que necesitás resolver.
-            </p>
-          </div>
-        </li>
-
-        <li class="paso">
-          <span class="paso-numero" aria-hidden="true">02</span>
-          <div>
-            <h4>Definimos una propuesta</h4>
-            <p>
-              Acordamos el alcance del servicio, los honorarios
-              y la documentación necesaria para comenzar.
-            </p>
-          </div>
-        </li>
-
-        <li class="paso">
-          <span class="paso-numero" aria-hidden="true">03</span>
-          <div>
-            <h4>Te acompañamos en el día a día</h4>
-            <p>
-              Organizamos las tareas y mantenemos
-              el contacto para dar seguimiento a tu actividad.
-            </p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section class="preguntas" aria-labelledby="titulo-preguntas">
-  <div class="contenedor preguntas-grilla">
-    <div class="seccion-intro">
-      <p class="etiqueta">PREGUNTAS FRECUENTES</p>
-
-      <h2 id="titulo-preguntas">
-  Respuestas para<br>
-  dar el primer paso.
-</h2>
-
-      <p class="seccion-descripcion">
-        Algunas respuestas para que puedas dar
-        el próximo paso con tranquilidad.
-      </p>
-    </div>
-
-    <div class="preguntas-lista">
-      <details class="pregunta">
-        <summary>¿Puedo consultar si recién estoy empezando?</summary>
-        <p>
-          Sí. Podemos orientarte en las inscripciones y en la
-          organización inicial de tu actividad. En la primera
-          conversación revisamos en qué etapa estás y qué necesitás.
-        </p>
-      </details>
-
-      <details class="pregunta">
-        <summary>¿Cómo se definen los honorarios?</summary>
-        <p>
-          La propuesta se prepara según tu actividad, el volumen
-          de trabajo y los servicios que necesites. Antes de
-          comenzar, acordamos el alcance y los honorarios.
-        </p>
-      </details>
-
-      <details class="pregunta">
-        <summary>¿Puedo cambiar de contador?</summary>
-        <p>
-          Sí. Revisamos tu situación y coordinamos con vos la
-          documentación necesaria para dar continuidad
-          al trabajo.
-        </p>
-      </details>
-
-      <details class="pregunta">
-        <summary>¿La atención puede ser a distancia?</summary>
-        <p>
-          Podemos realizar consultas y compartir documentación
-          por medios digitales. Si algún trámite requiere una
-          instancia presencial, lo coordinamos previamente.
-        </p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section
-  id="contacto"
-  class="contacto"
-  aria-labelledby="titulo-contacto"
->
-  <div class="contenedor">
-    <div class="contacto-panel">
-      <p class="etiqueta">CONVERSEMOS</p>
-
-      <h2 id="titulo-contacto">
-        El próximo paso de tu negocio<br>
-        empieza con una conversación.
-      </h2>
-
-      <p class="contacto-descripcion">
-        Contanos a qué te dedicás y qué necesitás resolver.
-        Ese es el punto de partida.
-      </p>
 
       <a
-        class="boton contacto-boton"
-        href="mailto:srodriguez.git@gmail.com?subject=Consulta%20desde%20la%20web"
-        aria-describedby="aviso-contacto"
+        class="boton boton-principal"
+        href="#contacto"
+        data-servicio="general"
       >
-        Quiero una web similar <span aria-hidden="true"></span>
+        Solicitar una consulta
       </a>
 
-      <p class="contacto-aviso" id="aviso-contacto">
-        Este estudio es ficticio. El contacto está dirigido al
-  desarrollador de esta demo, no ofrece atención contable.
-      </p>
     </div>
+
   </div>
+
 </section>
+
+    <!-- TIPOS DE CLIENTES -->
+
+    <section class="clientes seccion"
+             aria-labelledby="titulo-clientes">
+
+      <div class="contenedor">
+
+        <div class="clientes-cabecera revelar">
+
+          <p class="sobrelinea">A quiénes acompañamos</p>
+
+          <h2 id="titulo-clientes">
+            Cada actividad tiene sus particularidades.
+          </h2>
+
+        </div>
+
+        <div class="clientes-grilla">
+
+          <article class="cliente revelar">
+
+            <div class="cliente-icono" aria-hidden="true">
+
+              <svg viewBox="0 0 48 48" fill="none">
+
+                <rect x="10" y="6" width="28" height="36"
+                      rx="1"/>
+
+                <path d="M17 15H31"/>
+                <path d="M17 22H31"/>
+                <path d="M17 29H26"/>
+                <path d="M17 35H22"/>
+
+              </svg>
+
+            </div>
+
+            <h3>Profesionales independientes</h3>
+
+            <p>
+              Para quienes necesitan ocuparse de su
+              profesión sin perder de vista sus
+              obligaciones impositivas.
+            </p>
+
+            <a
+              class="enlace"
+              href="#contacto"
+              data-perfil="profesional"
+            >
+              Consultar por mi actividad
+            </a>
+
+          </article>
+
+          <article class="cliente revelar">
+
+            <div class="cliente-icono" aria-hidden="true">
+
+              <svg viewBox="0 0 48 48" fill="none">
+
+                <path d="M8 20L12 8H36L40 20"/>
+                <path d="M10 25V41H38V25"/>
+                <path d="M8 20H40"/>
+                <path d="M17 8L15 20"/>
+                <path d="M31 8L33 20"/>
+                <path d="M19 41V29H29V41"/>
+
+              </svg>
+
+            </div>
+
+            <h3>Comercios y emprendimientos</h3>
+
+            <p>
+              Para negocios que buscan ordenar sus
+              obligaciones, incorporar personal o
+              acompañar su crecimiento.
+            </p>
+
+            <a
+              class="enlace"
+              href="#contacto"
+              data-perfil="comercio"
+            >
+              Consultar por mi negocio
+            </a>
+
+          </article>
+
+          <article class="cliente revelar">
+
+            <div class="cliente-icono" aria-hidden="true">
+
+              <svg viewBox="0 0 48 48" fill="none">
+
+                <path d="M6 41H42"/>
+                <path d="M10 41V15H25V41"/>
+                <path d="M25 41V7H38V41"/>
+                <path d="M15 21H20"/>
+                <path d="M15 28H20"/>
+                <path d="M30 14H33"/>
+                <path d="M30 21H33"/>
+                <path d="M30 28H33"/>
+
+              </svg>
+
+            </div>
+
+            <h3>Pequeñas y medianas empresas</h3>
+
+            <p>
+              Para organizaciones que requieren un
+              acompañamiento contable, impositivo
+              y laboral más integral.
+            </p>
+
+            <a
+              class="enlace"
+              href="#contacto"
+              data-perfil="empresa"
+            >
+              Consultar por mi empresa
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ESTUDIO Y METODOLOGÍA -->
+
+    <section
+      class="estudio seccion"
+      id="estudio"
+      aria-labelledby="titulo-estudio"
+    >
+
+      <div class="contenedor estudio-grilla">
+
+        <div class="estudio-presentacion revelar">
+
+          <p class="sobrelinea">El estudio</p>
+
+          <h2 id="titulo-estudio">
+            Una relación profesional.
+            Un trato cercano.
+          </h2>
+
+          <p>
+            En Rivas &amp; Asociados proponemos una forma
+            de trabajar basada en conocer tu actividad,
+            comprender tus necesidades y definir un
+            acompañamiento acorde a ellas.
+          </p>
+
+          <p>
+            Buscamos que entiendas qué obligaciones
+            tenés, qué documentación necesitás presentar
+            y cuáles son los próximos pasos.
+          </p>
+
+          <a class="boton boton-claro" href="#contacto">
+            Conversemos sobre tu actividad
+          </a>
+
+        </div>
+
+        <div class="metodologia revelar">
+
+          <h3>Cómo empezamos a trabajar</h3>
+
+          <ol class="pasos">
+
+            <li class="paso">
+
+              <span class="paso-numero">01</span>
+
+              <div>
+                <h4>Primera conversación</h4>
+
+                <p>
+                  Conocemos tu actividad, tu situación
+                  actual y lo que necesitás resolver.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="paso">
+
+              <span class="paso-numero">02</span>
+
+              <div>
+                <h4>Propuesta de trabajo</h4>
+
+                <p>
+                  Definimos el alcance del servicio,
+                  los honorarios y la documentación
+                  necesaria para comenzar.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="paso">
+
+              <span class="paso-numero">03</span>
+
+              <div>
+                <h4>Seguimiento profesional</h4>
+
+                <p>
+                  Organizamos las tareas acordadas y
+                  mantenemos el contacto durante
+                  el desarrollo del servicio.
+                </p>
+              </div>
+
+            </li>
+
+          </ol>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+
+    <section
+      class="preguntas seccion"
+      id="preguntas"
+      aria-labelledby="titulo-preguntas"
+    >
+
+      <div class="contenedor preguntas-grilla">
+
+        <div class="preguntas-intro revelar">
+
+          <p class="sobrelinea">Antes de comenzar</p>
+
+          <h2 id="titulo-preguntas">
+            Preguntas frecuentes.
+          </h2>
+
+          <p>
+            Algunas respuestas sobre nuestra modalidad
+            de trabajo y el primer contacto con el estudio.
+          </p>
+
+        </div>
+
+        <div class="preguntas-lista revelar">
+
+          <details class="pregunta">
+
+            <summary>
+              ¿Puedo consultar si recién estoy empezando?
+            </summary>
+
+            <div class="pregunta-respuesta">
+
+              <p>
+                Sí. Podemos orientarte sobre las
+                inscripciones y la organización inicial
+                de tu actividad. Primero conversamos
+                sobre tu proyecto y sus características.
+              </p>
+
+            </div>
+
+          </details>
+
+          <details class="pregunta">
+
+            <summary>
+              ¿Cómo se definen los honorarios?
+            </summary>
+
+            <div class="pregunta-respuesta">
+
+              <p>
+                Los honorarios se determinan según
+                el tipo de actividad, el volumen de
+                trabajo y los servicios necesarios.
+                El alcance se acuerda antes de comenzar.
+              </p>
+
+            </div>
+
+          </details>
+
+          <details class="pregunta">
+
+            <summary>
+              ¿Puedo cambiar de contador?
+            </summary>
+
+            <div class="pregunta-respuesta">
+
+              <p>
+                Sí. Revisamos tu situación y coordinamos
+                la documentación necesaria para dar
+                continuidad al trabajo contable.
+              </p>
+
+            </div>
+
+          </details>
+
+          <details class="pregunta">
+
+            <summary>
+              ¿La atención puede ser a distancia?
+            </summary>
+
+            <div class="pregunta-respuesta">
+
+              <p>
+                Las consultas y el intercambio de
+                documentación pueden realizarse por
+                medios digitales, coordinando previamente
+                cualquier instancia presencial necesaria.
+              </p>
+
+            </div>
+
+          </details>
+
+          <details class="pregunta">
+
+            <summary>
+              ¿Puedo realizar una consulta puntual?
+            </summary>
+
+            <div class="pregunta-respuesta">
+
+              <p>
+                Sí. La propuesta contempla tanto
+                consultas específicas como modalidades
+                de acompañamiento periódico.
+              </p>
+
+            </div>
+
+          </details>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section
+      class="contacto seccion"
+      id="contacto"
+      aria-labelledby="titulo-contacto"
+    >
+
+      <div class="contenedor contacto-grilla">
+
+        <div class="contacto-intro revelar">
+
+          <p class="sobrelinea">Contacto</p>
+
+          <h2 id="titulo-contacto">
+            Hablemos de<br>
+            tu actividad.
+          </h2>
+
+          <p>
+            Contanos en qué etapa estás y qué necesitás
+            resolver. Una primera conversación nos
+            permite definir cómo podemos acompañarte.
+          </p>
+
+          <div class="contacto-firma">
+
+            <strong>Rivas &amp; Asociados</strong>
+
+            <span>
+              Asesoramiento contable,
+              impositivo y laboral.
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="contacto-panel revelar">
+
+          <h3>Iniciar una consulta</h3>
+
+          <p class="contacto-panel-descripcion">
+            Seleccioná las opciones que mejor
+            describan tu situación.
+          </p>
+
+          <div id="campos-consulta" hidden>
+
+            <div class="campo">
+
+              <label for="perfil">
+                ¿Cuál es tu actividad?
+              </label>
+
+              <select id="perfil" name="perfil">
+
+                <option value="general">
+                  Seleccionar actividad
+                </option>
+
+                <option value="profesional">
+                  Profesional independiente
+                </option>
+
+                <option value="comercio">
+                  Comercio o emprendimiento
+                </option>
+
+                <option value="empresa">
+                  Pequeña o mediana empresa
+                </option>
+
+                <option value="otra">
+                  Otra actividad
+                </option>
+
+              </select>
+
+            </div>
+
+            <div class="campo">
+
+              <label for="servicio">
+                ¿En qué necesitás ayuda?
+              </label>
+
+              <select id="servicio" name="servicio">
+
+                <option value="general">
+                  Consulta general
+                </option>
+
+                <option value="monotributo">
+                  Monotributo y autónomos
+                </option>
+
+                <option value="impuestos">
+                  Liquidación de impuestos
+                </option>
+
+                <option value="contabilidad">
+                  Contabilidad y balances
+                </option>
+
+                <option value="sueldos">
+                  Sueldos y cargas sociales
+                </option>
+
+                <option value="inicio">
+                  Inicio de actividades
+                </option>
+
+                <option value="pymes">
+                  Asesoramiento para pymes
+                </option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+          <div class="contacto-aviso" id="aviso-contacto">
+
+            <strong>Proyecto demostrativo</strong>
+
+            <p>
+              Este estudio es ficticio. Podés probar
+              el contacto mediante un correo dirigido
+              al desarrollador de esta web.
+              No se ofrece asesoramiento contable.
+            </p>
+
+          </div>
+
+          <a
+            class="boton boton-principal"
+            id="enlace-consulta"
+            href="mailto:srodriguez.git@gmail.com?subject=Consulta%20sobre%20la%20demo%20Rivas%20y%20Asociados"
+            aria-describedby="aviso-contacto"
+          >
+            Probar contacto por correo
+          </a>
+
+          <p class="contacto-privacidad">
+            El mensaje se abrirá en tu aplicación de
+            correo para que puedas revisarlo.
+            No ingreses información fiscal ni confidencial.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
 
   </main>
 
-<footer class="pie">
-  <div class="contenedor pie-contenido">
-    <a class="marca" href="#inicio">
-      <span class="marca-icono" aria-hidden="true">R.</span>
+  <!-- FOOTER -->
 
-      <span class="marca-texto">
-        Rivas & Asociados
-        <small>ESTUDIO CONTABLE</small>
-      </span>
-    </a>
+  <footer class="pie">
 
-    <p class="pie-nota">
-      Proyecto de portfolio · Estudio ficticio
-    </p>
+    <div class="contenedor">
 
-    <a class="enlace-texto" href="#inicio">
-      Volver arriba <span aria-hidden="true">↑</span>
-    </a>
-  </div>
-</footer>
+      <div class="pie-principal">
+
+        <a class="marca" href="#inicio">
+
+          <span class="marca-icono" aria-hidden="true">
+            R<span>.</span>
+          </span>
+
+          <span class="marca-texto">
+            Rivas &amp; Asociados
+            <small>Estudio contable</small>
+          </span>
+
+        </a>
+
+        <nav class="pie-navegacion"
+             aria-label="Navegación del pie de página">
+
+          <a href="#servicios">Servicios</a>
+          <a href="#estudio">El estudio</a>
+          <a href="#contacto">Contacto</a>
+
+        </nav>
+
+      </div>
+
+      <div class="pie-secundario">
+
+        <p>
+          Proyecto conceptual de SR. Digital Studio.
+          Estudio ficticio.
+        </p>
+
+        <a href="#inicio">Volver al inicio</a>
+
+      </div>
+
+    </div>
+
+  </footer>
 
 </body>
 </html>
