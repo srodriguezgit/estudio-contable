@@ -113,6 +113,11 @@ document.addEventListener("click", (evento) => {
 
 });
 
+document.querySelector(".navegacion .marca").addEventListener("click", () => {
+  if (vistaMovil.matches) {
+    cambiarMenu(false);
+  }
+});
 vistaMovil.addEventListener("change", adaptarMenu);
 
 adaptarMenu();
@@ -471,11 +476,48 @@ selectorServicio.addEventListener(
    CONECTAR SERVICIOS CON EL CONTACTO
 ================================================== */
 
+function enfocarConsulta(selector) {
+  if (window.matchMedia("(pointer: coarse)").matches) {
+    const contacto = document.querySelector("#contacto");
+    contacto.setAttribute("tabindex", "-1");
+    contacto.focus({ preventScroll: true });
+    contacto.addEventListener(
+      "blur",
+      () => contacto.removeAttribute("tabindex"),
+      { once: true }
+    );
+  } else {
+    selector.focus({ preventScroll: true });
+  }
+}
 const enlacesServicio = document.querySelectorAll(
   "[data-servicio]"
 );
 
 enlacesServicio.forEach((enlace) => {
+  const fila = enlace.closest(".servicio");
+  let finPresion;
+
+  enlace.addEventListener("pointerdown", (evento) => {
+    if (evento.pointerType !== "touch") return;
+
+    clearTimeout(finPresion);
+    fila.classList.add("servicio-presionado");
+  });
+
+  enlace.addEventListener("pointerup", (evento) => {
+    if (evento.pointerType !== "touch") return;
+
+    finPresion = setTimeout(() => {
+      fila.classList.remove("servicio-presionado");
+    }, 120);
+  });
+
+  enlace.addEventListener("pointercancel", () => {
+    clearTimeout(finPresion);
+    fila.classList.remove("servicio-presionado");
+  });
+
 
   enlace.addEventListener("click", () => {
 
@@ -493,9 +535,7 @@ enlacesServicio.forEach((enlace) => {
 
     actualizarContacto();
 
-    selectorServicio.focus({
-      preventScroll: true
-    });
+    enfocarConsulta(selectorServicio);
 
   });
 
@@ -528,9 +568,7 @@ enlacesPerfil.forEach((enlace) => {
 
     actualizarContacto();
 
-    selectorPerfil.focus({
-      preventScroll: true
-    });
+    enfocarConsulta(selectorPerfil);
 
   });
 
@@ -552,12 +590,32 @@ actualizarContacto();
 let scrollAnterior = Math.max(0, window.scrollY);
 let desplazamientoAcumulado = 0;
 let scrollPendiente = false;
+let navegacionPorAncla = false;
+let finNavegacionPorAncla;
 
 function mostrarEncabezado() {
   encabezado.classList.remove("encabezado-oculto");
   desplazamientoAcumulado = 0;
 }
 
+/* Los saltos intencionales respetan el espacio reservado para la barra. */
+function finalizarNavegacionPorAncla() {
+  navegacionPorAncla = false;
+  desplazamientoAcumulado = 0;
+  scrollAnterior = Math.max(0, window.scrollY);
+}
+
+document.addEventListener("click", (evento) => {
+  const enlace = evento.target.closest('a[href^="#"]');
+  if (!enlace || !document.querySelector(enlace.getAttribute("href"))) {
+    return;
+  }
+
+  navegacionPorAncla = true;
+  mostrarEncabezado();
+  clearTimeout(finNavegacionPorAncla);
+  finNavegacionPorAncla = setTimeout(finalizarNavegacionPorAncla, 220);
+});
 function gestionarVisibilidadEncabezado() {
 
   const scrollActual = Math.max(
@@ -571,6 +629,13 @@ function gestionarVisibilidadEncabezado() {
   const diferencia = scrollActual - scrollAnterior;
 
   scrollAnterior = scrollActual;
+
+  if (navegacionPorAncla) {
+    mostrarEncabezado();
+    clearTimeout(finNavegacionPorAncla);
+    finNavegacionPorAncla = setTimeout(finalizarNavegacionPorAncla, 160);
+    return;
+  }
 
   const menuAbierto =
     vistaMovil.matches &&

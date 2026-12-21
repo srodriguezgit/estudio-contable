@@ -1472,7 +1472,7 @@ h3 {
    INTERACCIONES
 ================================================== */
 
-@media (hover: hover) {
+@media (hover: hover) and (pointer: fine) {
 
   .boton-principal:hover {
     background: var(--verde-oscuro);
@@ -2567,7 +2567,7 @@ h3 {
   line-height: 1.7;
 }
 
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
 
   .principio:hover .principio-marca {
     transform: rotate(45deg);
@@ -2719,7 +2719,7 @@ h3 {
 
 /* Interacción sutil sobre la fila */
 
-@media (hover: hover) {
+@media (hover: hover) and (pointer: fine) {
 
   .servicio:hover {
     padding-inline: 18px;
@@ -2832,4 +2832,469 @@ h3 {
     transform: none;
   }
 
+}
+
+/* ==================================================
+   AJUSTES RESPONSIVE DE EXPERIENCIA
+================================================== */
+
+@media (max-width: 980px) {
+  /* El menu es una capa bajo la barra, no una fila del flujo. */
+  .navegacion {
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+
+  .menu {
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 8px 32px 12px;
+    max-height: calc(100vh - 77px);
+    max-height: calc(100dvh - 77px);
+    background: var(--fondo);
+    border-bottom: 1px solid var(--linea);
+    box-shadow: 0 12px 24px rgb(17 45 48 / 12%);
+    overscroll-behavior: contain;
+  }
+
+  .menu a:not(.menu-contacto) {
+    border-bottom: 1px solid var(--linea);
+  }
+
+  .menu .menu-contacto {
+    margin-bottom: 0;
+  }
+
+  .menu-toggle {
+    flex-shrink: 0;
+  }
+
+  .encabezado:has(.menu-toggle[aria-expanded="true"]) {
+    transform: none;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 86px;
+  }
+
+  .menu {
+    padding-inline: 20px;
+    max-height: calc(100vh - 71px);
+    max-height: calc(100dvh - 71px);
+  }
+
+  .bienvenida-contenido {
+    padding-block: 32px 26px;
+    gap: 27px;
+  }
+
+  .identificacion {
+    margin-bottom: 15px;
+  }
+
+  .bienvenida h1 {
+    font-size: clamp(32px, 10vw, 52px);
+  }
+
+  .bienvenida-descripcion {
+    margin-block: 16px 21px;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .bienvenida-acciones {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px 15px;
+  }
+
+  .bienvenida-acciones .boton {
+    width: auto;
+    min-height: 48px;
+    padding: 12px 16px;
+  }
+
+  .bienvenida-acciones .enlace {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 0;
+  }
+
+  .bienvenida-acciones .enlace::after {
+    bottom: 8px;
+  }
+
+  .bienvenida-visual {
+    width: min(100% - 10px, 500px);
+    margin-right: 10px;
+  }
+
+  .documento-respaldo {
+    inset: 8px -10px -8px 10px;
+  }
+
+  .documento {
+    padding: 15px 18px 13px;
+  }
+
+  .documento-cabecera {
+    padding-bottom: 10px;
+  }
+
+  .documento-monograma {
+    font-size: 29px;
+  }
+
+  .documento-titulo {
+    padding-block: 11px 12px;
+  }
+
+  .documento-titulo p {
+    margin-top: 5px;
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .documento-titulo br {
+    display: none;
+  }
+
+  .documento-registros {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 13px;
+  }
+
+  .registro {
+    grid-template-columns: 17px minmax(0, 1fr);
+    gap: 4px;
+    padding-block: 8px;
+  }
+
+  .registro-indice {
+    padding-top: 2px;
+  }
+
+  .registro strong {
+    font-size: 13px;
+    margin-bottom: 2px;
+  }
+
+  .registro small {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .documento-pie {
+    margin-top: 2px;
+    padding-top: 8px;
+    font-size: 10px;
+  }
+
+  .bienvenida-pie {
+    align-items: stretch;
+    gap: 10px;
+    padding-block: 12px 15px;
+  }
+
+  .bienvenida-publico {
+    display: grid;
+    grid-template-columns: 1fr 0.65fr 1.1fr;
+    align-items: stretch;
+    gap: 0;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .bienvenida-publico span {
+    display: grid;
+    place-items: center;
+    padding-inline: 8px;
+    line-height: 1.4;
+  }
+
+  .bienvenida-publico span + span {
+    padding-left: 8px;
+    border-left: 1px solid rgb(255 255 255 / 25%);
+  }
+
+  .identificacion-demo {
+    text-align: right;
+    font-size: 11px;
+  }
+
+  .seccion {
+    padding-block: clamp(48px, 8vw, 65px);
+  }
+
+  .presentacion {
+    padding-block: 48px;
+  }
+
+  .sobrelinea {
+    margin-bottom: 16px;
+  }
+
+  .servicio {
+    padding-block: 18px;
+    gap: 5px;
+  }
+
+  .servicio > p,
+  .principio p,
+  .paso p {
+    font-size: 15px;
+  }
+
+.pregunta summary {
+    gap: 12px;
+    padding-block: 18px;
+    min-height: 60px;
+    font-size: 16px;
+  }
+
+  .campo label {
+    font-size: 14px;
+  }
+
+  .contacto-aviso p,
+  .contacto-privacidad {
+    font-size: 13px;
+  }
+
+  .pie-principal {
+    gap: 12px;
+    padding-bottom: 16px;
+  }
+
+  .pie-navegacion {
+    gap: 4px 22px;
+    font-size: 14px;
+  }
+
+  .pie-navegacion a,
+  .pie-secundario a,
+  .cliente .enlace,
+  .presentacion .enlace {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .cliente .enlace::after,
+  .presentacion .enlace::after {
+    bottom: 8px;
+  }
+
+  .pie-secundario {
+    padding-top: 18px;
+    gap: 2px;
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 980px) {
+  .bienvenida-contenido {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 20px;
+    padding-block: 36px;
+  }
+
+  .bienvenida h1 {
+    font-size: clamp(36px, 4.8vw, 48px);
+  }
+
+  .bienvenida-descripcion {
+    margin-block: 16px 21px;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .bienvenida-acciones {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px 15px;
+  }
+
+  .bienvenida-acciones .boton {
+    width: auto;
+    min-height: 48px;
+    padding: 12px 16px;
+  }
+
+  .bienvenida-visual {
+    width: min(100% - 10px, 340px);
+    justify-self: end;
+  }
+
+  .documento {
+    padding: 15px 18px 13px;
+  }
+
+  .documento-cabecera {
+    padding-bottom: 10px;
+  }
+
+  .documento-titulo {
+    padding-block: 11px 12px;
+  }
+
+  .documento-titulo p {
+    margin-top: 5px;
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .documento-titulo br {
+    display: none;
+  }
+
+  .documento-pie {
+    margin-top: 2px;
+    padding-top: 8px;
+    font-size: 10px;
+  }
+
+  .documento-registros {
+    grid-template-columns: 1fr;
+  }
+
+  .registro {
+    grid-template-columns: 22px minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .bienvenida-pie {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .bienvenida-publico {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .bienvenida-publico span {
+    padding-inline: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .menu {
+    padding-inline: 16px;
+  }
+
+  .bienvenida-acciones .boton {
+    width: 100%;
+  }
+
+  .documento {
+    padding-inline: 12px;
+  }
+
+  .documento-registros {
+    column-gap: 10px;
+  }
+
+  .registro {
+    grid-template-columns: 14px minmax(0, 1fr);
+    gap: 3px;
+  }
+}
+
+@media (max-width: 760px) and (hover: hover) and (pointer: fine) {
+  .servicio:hover {
+    padding-inline: 12px;
+  }
+}
+
+@media (hover: none) {
+  .servicio-nombre {
+    transition:
+      color 250ms ease,
+      text-decoration-color 250ms ease,
+      padding-inline-start 120ms var(--movimiento);
+  }
+
+  .servicio > p {
+    transition: padding-inline-start 120ms var(--movimiento);
+  }
+
+  .servicio:is(.servicio-presionado, :has(.servicio-nombre:active)) {
+    background: #f5f7f3;
+  }
+
+  .servicio:is(.servicio-presionado, :has(.servicio-nombre:active))::before {
+    transform: scaleY(1);
+    transition-duration: 120ms;
+  }
+
+  .servicio:is(.servicio-presionado, :has(.servicio-nombre:active)) .servicio-nombre,
+  .servicio:is(.servicio-presionado, :has(.servicio-nombre:active)) > p {
+    padding-inline-start: 9px;
+  }
+
+  .boton:active,
+  .menu-toggle:active {
+    opacity: 0.82;
+  }
+
+  .enlace:active,
+  .servicio-nombre:active,
+  .pregunta summary:active {
+    color: var(--verde-medio);
+  }
+
+  .enlace-claro:active {
+    color: var(--menta);
+  }
+}
+
+@media (max-width: 980px) and (prefers-reduced-motion: no-preference) {
+  .menu:not([hidden]) {
+    animation: entrada-menu 180ms ease-out both;
+  }
+
+  @keyframes entrada-menu {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  /* Mantener el mismo lenguaje de movimiento, sin demorar la lectura. */
+  .bienvenida-fondo {
+    animation-duration: 550ms;
+  }
+
+  .linea-titulo > span {
+    animation-duration: 580ms;
+  }
+
+  .bienvenida-descripcion {
+    animation-duration: 550ms;
+    animation-delay: 180ms;
+  }
+
+  .bienvenida-acciones {
+    animation-duration: 550ms;
+    animation-delay: 250ms;
+  }
+
+  .bienvenida-visual {
+    animation: entrada-suave 650ms var(--movimiento) 180ms both;
+  }
+
+  .revelar.is-visible {
+    animation-duration: 420ms;
+  }
 }
